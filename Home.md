@@ -1,5 +1,7 @@
-Welcome to the BigSmall_Framework wiki!
+Welcome to the Big & Small Framework wiki!
 
-This wiki is aimed towards modders wanting to use the Big and Small Framework, for example to create races. For the user guide, see [**Big and Small Genes**](https://github.com/RedMattis/BigSmall_Genes/wiki)
+This wiki is aimed towards modders wanting to use the Big and Small Framework, for example to create races.
+
+If you are looking for the user guide that goes over genes and various mod content see [**Big and Small Genes**](https://github.com/RedMattis/BigSmall_Genes/wiki)
 
 This wiki is work in progress.
