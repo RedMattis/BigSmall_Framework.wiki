@@ -5,16 +5,16 @@ _In conclusion an Astartes should have "Melee-damage +100000 %", right? Astartes
 Actually. Vanilla's Archotech Arms are described as being able to tear Plasteel, and those are less deadly than a regular hammer. What is up with that? Is Tynan `Incapable of Math`?
 
 # RimWorld is a World of Icons
-RimWorld is a world where rats are a lethal threat cows are pushovers, and humans can fist-fight berserk elephants.
+This is a world where 5 rats are a lethal threat, cows are pushovers, and humans can go into a prolonged fist-fight against a berserk elephant.
 ![image](https://github.com/user-attachments/assets/c2e98ab6-cd22-4a74-aefb-92c5809d823f)
 _(Source: Wikipedia commons)_
 
-The balancing of RimWorlds mechanics _and_ art think of it as a board-game caricature of 'a simulation game'.
+When it comes to RimWorlds mechanics _and_ art think of it as a **board-game** caricature of 'a simulation game'.
 
-When making your own designs think less of what it realistically does and more about the "feeling" you want it to evoke.
+Think less of what something realistically does and more about the "feeling" you want it to evoke with the content of your mod.
 
 ## Gameplay
-The first step when making anything is to check how Ludeon does it. Find their data files and search them with a program like Visual Studio Code.
+The first step when making anything is always to check how Ludeon does it. Find their data files and search them with a program like Visual Studio Code.
 
 ### Numerical Balance
 * Space Marine? Hussars are "World of Icon" Space Marines, so reference and compare to them
@@ -23,8 +23,10 @@ The first step when making anything is to check how Ludeon does it. Find their d
 
 It can be tempting to do your theme "justice" by inflating numbers, but ultimately all this does is risk making content from vanilla RimWorld and other mods become irrelevant when your mod is active and make it harder for users to justify adding it to modpacks with those mods.
 
+That's not to say Ludeon's balance is always spot on either, but it gives you somewhere to start.
+
 ### General Balance
-Whatever you design try to add clear and relevant strengths and weaknesses. E.g.
+Whatever you design try to add clear and relevant strengths and weaknesses.
 
 * Vampires are powerful but fear ~~garlic~~ fire, and need blood to thrive.
 * Genies are good crafters and researchers but suboptimal in other fields.
@@ -33,7 +35,9 @@ Whatever you design try to add clear and relevant strengths and weaknesses. E.g.
 
 Ideally you want a clear identity for your designs so players go "Oh, a genie! I needed a proper crafter!", or "An Ogre? Giant meat-wall with a club. Good.".
 
-It is best to avoid Jack of All Trades designs for several reasons:
+***
+
+It is best to avoid **Jack of All Trades** designs for several reasons:
 
 * Hard for players to gauge how to use them.
 * Crowds out specialised options
@@ -64,11 +68,15 @@ Buildings and less important elements generally avoid inner black lines except t
 Background elements like grass and trees often have a background-blending faded outline if at all. Background elements shouldn't be confused for "icons" like characters or important buildings. Try to keep them muted.
 
 ### Art Scale
-_Say you want to put Godzilla in the game, or a Zentradi for your mecha mod, should you make them 10-50x the size of a human?_
+_Say you want to put **Godzilla** in the game, or a Zentradi for your mecha mod, should you make them 10-50x the size of a human?_
 
 Rats in RimWorld are enormous and Cows are tiny. Don't try to scale things realistically. Think of them like icons.
 
+***
+
 For very small creatures like pixies I'd suggest not making them smaller than human babies, or taking Zelda-like approaches such as making them a ball of light with wings poking out. Scaling them to a tiny size will make them look cluttered or hard to spot.
+
+***
 
 Creatures are at most 1 tile big, and making them render more than twice that both conflicts with how RimWorld handles scale and more importantly leads to busy overlapping icons.
 
