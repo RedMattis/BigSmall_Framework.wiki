@@ -24,7 +24,23 @@ The first step when making anything is to check how Ludeon does it. Find their d
 It can be tempting to do your theme "justice" by inflating numbers, but ultimately all this does is risk making content from vanilla RimWorld and other mods become irrelevant when your mod is active and make it harder for users to justify adding it to modpacks with those mods.
 
 ### General Balance
-Whatever you design try to add 
+Whatever you design try to add clear and relevant strengths and weaknesses. E.g.
+
+* Vampires are powerful but fear ~~garlic~~ fire, and need blood to thrive.
+* Genies are good crafters and researchers but suboptimal in other fields.
+* Giants are powerful but hungry and their might combined with bad-tempered mood makes them risky to keep around.
+* Grenades are powerful but prone to friendly fire.
+
+Ideally you want a clear identity for your designs so players go "Oh, a genie! I needed a proper crafter!", or "An Ogre? Giant meat-wall with a club. Good.".
+
+It is best to avoid Jack of All Trades designs for several reasons:
+
+* Hard for players to gauge how to use them.
+* Crowds out specialised options
+* Harder to balance as a developer.
+* Generally doesn't lend itself to interesting gameplay.
+
+E.g. an industrial craftable 3-short burst rifle with a bayonet competes and may crowd out melee weapons, assault rifles, and battle rifles with little effort or thought from the player's end.
 
 ## Art
 When making RimWorld art keep the idea of "Icon" and "Background" in mind. Important "Icons" should be easily identified while less important background should avoid distracting from the icons.
