@@ -3,7 +3,7 @@ You can change a variety of behaviour by simply changing StatDefs such as `SM_Bo
 
 The file linked in the header contains a number of other StatDefs such as `SM_BulletDmgMult` which reduces how much damage you take from small-piercing projectiles (and to a lesser degree stabs from spears and arrows).
 
-# [https://github.com/RedMattis/BigSmall_Framework/blob/main/1.5/Main/Source/BetterPrerequisites/ModExtensions/PawnExtension.cs](PawnExtension)
+# [PawnExtension](https://github.com/RedMattis/BigSmall_Framework/blob/main/1.5/Main/Source/BetterPrerequisites/ModExtensions/PawnExtension.cs)
 The PawnExtension can be applied to Traits, Genes, and Hediffs, and contains a large part of the Big & Small Framework's fancies features.
 
 If you for example want to make a bionic, gene, or race which cannot get "disfigured" you can set preventDisfigurement in a ModExtension tagged with it's class:
