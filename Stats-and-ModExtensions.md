@@ -13,7 +13,8 @@ If you for example want to make a bionic, gene, or race which cannot get "disfig
   <li Class="BigAndSmall.PawnExtension">
     <preventDisfigurement>true</preventDisfigurement>`
   </li>
-</modExtensions>```
+</modExtensions>
+```
 
 # [PawnKindExtension](https://github.com/RedMattis/BigSmall_Framework/blob/main/1.5/Main/Source/BetterPrerequisites/ModExtensions/PawnKindExtension.cs)
 This is a small extension which lets you modify pawnkinds in a few way. For example give them extra psylink levels, genes, and so on.
