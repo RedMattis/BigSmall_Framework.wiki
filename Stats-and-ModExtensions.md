@@ -19,7 +19,7 @@ If you for example want to make a bionic, gene, or race which cannot get "disfig
 # [PawnKindExtension](https://github.com/RedMattis/BigSmall_Framework/blob/main/1.5/Main/Source/BetterPrerequisites/ModExtensions/PawnKindExtension.cs)
 This is a small extension which lets you modify pawnkinds in a few way. For example give them extra psylink levels, genes, and so on.
 
-# [XenotypExtension](https://github.com/RedMattis/BigSmall_Framework/blob/main/1.5/Main/Source/BetterPrerequisites/ModExtensions/XenotypeExtension.cs)
+# [XenotypeExtension](https://github.com/RedMattis/BigSmall_Framework/blob/main/1.5/Main/Source/BetterPrerequisites/ModExtensions/XenotypeExtension.cs)
 Mostly relevant of you have a xenotype you want to always spawn in as a particular race, or if you are setting up morphs such as insect castes or were-creatures.
 
 # Other
