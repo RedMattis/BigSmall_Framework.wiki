@@ -5,9 +5,9 @@ The reason to view them as layers is because each step (somewhat) overrides or m
 # 1. Fundamentals (Race)
 This is where you put stuff that either:
 1. **Very** fundamental things, e.g. "my race is actually a synthetic life-form, not a human".
-  * See Big & Small's Synths & robots for example. They still support ~~genes~~ nanomachines, but separating them  from humans makes sense
+_See Big & Small's Synths & robots for example. They still support ~~genes~~ nanomachines, but separating them  from humans makes sense_
 2. Does changes genes don't quite support (extra limbs/organs/...)
-  * Note, B&S **does** support **auto-merged** races for this, which is how it lets you combine 4 arms with wings with a snake tail, etc.
+_Note, B&S **does** support **auto-merged** races for this, which is how it lets you combine 4 arms with wings with a snake tail, etc._
 
 # 2. Mutable Fundamentals (Endogenes)
 Suitable for stuff native to the character's species/race. E.g. a completely alien-world snake-person being a snake-person isn't some "mod" you can just "remove" to turn them into humans but you ***could*** use xenogenes to make them resemble a human...
