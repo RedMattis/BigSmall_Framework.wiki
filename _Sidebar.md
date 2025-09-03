@@ -1,6 +1,6 @@
-# [**Home**](https://github.com/RedMattis/BigSmall_Framework/wiki)
+## [**Home**](https://github.com/RedMattis/BigSmall_Framework/wiki)
 
-### [**Big and Small Series**](https://github.com/RedMattis/BigSmall_Genes/wiki)
+## [**Big and Small Series**](https://github.com/RedMattis/BigSmall_Genes/wiki)
 ---
 * [Big and Small Genes Wiki](https://github.com/RedMattis/BigSmall_Genes/wiki)
 
