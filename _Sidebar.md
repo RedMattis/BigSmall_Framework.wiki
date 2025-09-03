@@ -16,7 +16,7 @@
 * [New Stats](https://github.com/RedMattis/BigSmall_Framework/wiki/Stats-and-ModExtensions)
 * [ModExtensions](https://github.com/RedMattis/BigSmall_Framework/wiki/Stats-and-ModExtensions)
 
-## [**Graphics**](https://github.com/RedMattis/BigSmall_Framework/wiki/Framework-Features)
+## **Graphics**
 * [Tags & Colors](https://github.com/RedMattis/BigSmall_Framework/wiki/Tags-&-Colours)
 
 
