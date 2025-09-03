@@ -13,7 +13,7 @@
 ## **Framework Features**
 * [Global Settings](https://github.com/RedMattis/BigSmall_Framework/wiki/Framework-Features)
 * [Sapient Animals and Mechanoids](https://github.com/RedMattis/BigSmall_Framework/wiki/Framework-Features)
-* [Stats](https://github.com/RedMattis/BigSmall_Framework/wiki/Stats-and-ModExtensions)
+* [New Stats](https://github.com/RedMattis/BigSmall_Framework/wiki/Stats-and-ModExtensions)
 * [ModExtensions](https://github.com/RedMattis/BigSmall_Framework/wiki/Stats-and-ModExtensions)
 
 ## [**Graphics**](https://github.com/RedMattis/BigSmall_Framework/wiki/Framework-Features)
