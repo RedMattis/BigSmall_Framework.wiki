@@ -1,11 +1,11 @@
-### [**Home**](https://github.com/RedMattis/BigSmall_Framework/wiki)
-***
+# [**Home**](https://github.com/RedMattis/BigSmall_Framework/wiki)
+
 ### [**Big and Small Series**](https://github.com/RedMattis/BigSmall_Genes/wiki)
-***
+---
 * [Big and Small Genes Wiki](https://github.com/RedMattis/BigSmall_Genes/wiki)
 
 ### **Guide & Samples**
-***
+---
 * [Creating Custom Races with Big & Small Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3360668794)
 
 ### [**Framework Features**](https://github.com/RedMattis/BigSmall_Framework/wiki/Framework-Features)
