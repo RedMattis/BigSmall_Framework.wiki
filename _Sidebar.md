@@ -7,7 +7,7 @@
 * [Creating Custom Races with Big & Small Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3360668794)
 
 # [**Framework Features**](https://github.com/RedMattis/BigSmall_Framework/wiki/Framework-Features)
-* ## **Systems**
+* **Systems**
   * [Stats and ModExtensions](https://github.com/RedMattis/BigSmall_Framework/wiki/Stats-and-ModExtensions)
 
 
