@@ -1,4 +1,4 @@
-# Big and Small Framework - Start Page
+## Big and Small Framework - Start Page
 
 Welcome to the Big & Small **Framework** wiki!
 
