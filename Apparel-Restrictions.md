@@ -1,0 +1,58 @@
+When creating races whether using genes or not you often want to limit what they can wear for a number of reasons.
+
+For example if you're using a custom body-shape you might want to only permit clothing you have art for, or perhaps you are making a hulking monster that can only wear belts and headgear?
+
+# Apparel Restriction
+`ApparelRestriction` is a property on the PawnExtension. What follows here is a snippet from the NekoHarpy Sample Mod.
+
+```xml
+<apparelRestrictions>
+<tags>
+  <allowlist>
+    <li>Warcasket</li>
+    <li>Barbarian</li>
+  </allowlist>
+</tags>
+<apparelLayers>
+  <blacklist>
+    <!-- Nekoharpies can't fit inside power armor! -->
+    <li>Shell</li>
+  </blacklist>
+</apparelLayers>
+<bodyPartGroups>
+  <blacklist>
+    <li>FullHead</li>
+  </blacklist>
+</bodyPartGroups>
+```
+
+## Quick-options
+You can declare `<noClothes>true</noClothes>`, `noArmor`, `absolutelyNothing` or `exceptNudistFriendly` as quick ways to prevent wide categories of apparel.
+
+Apparel excluded via the quick options can be overriden with "allowlists" if you need to get specific items through.
+
+## Filter
+You can filter apparel based on `tags`, `apparelLayers`, and `bodyPartGroups`.
+
+If an apparel item fails filtering the player will be informed when trying to equip the item. It will also be automatically removed from the pawn.
+
+If a raider should happen to somehow still spawn with the item it will get deleted silently, while player-controlled pawns will drop it on the floor.
+
+Example of safely adding a new "BS_RoyalAndIdeologyHats" tag to apparel without them.
+```xml
+  <Operation Class="PatchOperationAdd">
+  <success>Always</success>
+  <xpath>Defs/ThingDef[defName="Apparel_CrownStellic" or defName="Apparel_Crown" or defName="Apparel_Tailcap" or defName="Apparel_VisageMask"]/apparel[not(tags)]</xpath>
+  <value>
+    <tags/>
+  </value>
+</Operation>
+
+<Operation Class="PatchOperationAdd">
+  <success>Always</success>
+  <xpath>Defs/ThingDef[defName="Apparel_CrownStellic" or defName="Apparel_Crown" or defName="Apparel_Tailcap" or defName="Apparel_VisageMask"]/apparel/tags</xpath>
+  <value>
+    <li>BS_RoyalAndIdeologyHats</li>
+  </value>
+</Operation>
+```
