@@ -1,5 +1,3 @@
-# Babies
-
 ## Baby birth count
 How many babies the pawn will birth. Each list entry is one random outcome of equal weigh.
 
