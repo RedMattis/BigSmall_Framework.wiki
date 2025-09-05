@@ -18,7 +18,7 @@
 ## [Stats and StatDefs](https://github.com/RedMattis/BigSmall_Framework/wiki/Stats-and-StatDefs)
 
 ## [**ModExtensions**](https://github.com/RedMattis/BigSmall_Framework/wiki/ModExtensions)
-* **Pawn Extension**
+* ### Pawn Extension
   * [General](https://github.com/RedMattis/BigSmall_Framework/wiki/PawnExtension-General)
   * [Apperance](https://github.com/RedMattis/BigSmall_Framework/wiki/Rendering-Settings)
   * [Filters and forced conditions](https://github.com/RedMattis/BigSmall_Framework/wiki/Filters-and-forced-conditions)
