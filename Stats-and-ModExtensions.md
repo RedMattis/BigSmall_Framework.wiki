@@ -6,7 +6,7 @@ The file linked in the header contains a number of other StatDefs such as `SM_Bu
 [StatDefs XML](https://github.com/RedMattis/BigSmall_Framework/blob/main/1.5/Common/Defs/StatDefs.xml)
 
 # PawnExtension
-The PawnExtension can be applied to Traits, Genes, and Hediffs, and contains a large part of the Big & Small Framework's fancies features.
+The PawnExtension can be applied to Traits, Genes, and Hediffs, and contains a large part of the Big & Small Framework's features.
 
 If you for example want to make a bionic, gene, or race which cannot get "disfigured" you can set preventDisfigurement in a ModExtension tagged with it's class:
 
