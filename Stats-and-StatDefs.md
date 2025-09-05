@@ -3,4 +3,4 @@ You can change a variety of behaviour by simply changing StatDefs such as `SM_Bo
 
 The file linked in the header contains a number of other StatDefs such as `SM_BulletDmgMult` which reduces how much damage you take from small-piercing projectiles (and to a lesser degree stabs from spears and arrows).
 
-[StatDefs XML](https://github.com/RedMattis/BigSmall_Framework/blob/main/1.6/Common/Defs/StatDefs.xml)
+[StatDefs XML](https://github.com/RedMattis/BigSmall_Framework/blob/main/1.6/Base/Defs/StatDefs.xml)
