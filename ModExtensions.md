@@ -1,9 +1,4 @@
-# StatDefs 
-You can change a variety of behaviour by simply changing StatDefs such as `SM_BodySizeOffset` which will make a pawn larger and stronger, but also hungrier. Or `SM_Cosmetic_BodySizeOffset` for a cosmetic version.
-
-The file linked in the header contains a number of other StatDefs such as `SM_BulletDmgMult` which reduces how much damage you take from small-piercing projectiles (and to a lesser degree stabs from spears and arrows).
-
-[StatDefs XML](https://github.com/RedMattis/BigSmall_Framework/blob/main/1.5/Common/Defs/StatDefs.xml)
+`modextensions` is a special xml entry that can be added to most entries in RimWorld. The modextensions mentioned here and in other places are added as items to this entry. When added to the right place they will be picked up and used by this framework.
 
 # PawnExtension
 The PawnExtension can be applied to Traits, Genes, and Hediffs, and contains a large part of the Big & Small Framework's features.
