@@ -18,7 +18,7 @@ When found/activated this may try to swap the thing of a pawn into the supplied 
 
 ```xml
 <thingDefSwap>BS_Centaur</thingDefSwap>
-```xml
+```
 
 ## Apply Hediff to Body
 Applies a Hediff to the pawn. It can contain conditions.
