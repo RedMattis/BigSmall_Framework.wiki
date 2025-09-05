@@ -17,12 +17,11 @@
 ## [Stats and StatDefs](https://github.com/RedMattis/BigSmall_Framework/wiki/Stats-and-StatDefs)
 
 ## [**ModExtensions**](https://github.com/RedMattis/BigSmall_Framework/wiki/ModExtensions)
-
-
-## **Filters**
-* [Blacklisting and Whitelisting](https://github.com/RedMattis/BigSmall_Framework/wiki/Blacklisting-and-Whitelisting-via-filter-lists)
 * [Forced conditions and filters](https://github.com/RedMattis/BigSmall_Framework/wiki/Forced-conditions-and-filters)
-* [Apparel Rerstriction](https://github.com/RedMattis/BigSmall_Framework/wiki/Apparel-Restrictions)
+* [Apparel Restrictions](https://github.com/RedMattis/BigSmall_Framework/wiki/Apparel-Restrictions)
+
+## **Filtering**
+* [Blacklisting and Whitelisting](https://github.com/RedMattis/BigSmall_Framework/wiki/Blacklisting-and-Whitelisting-via-filter-lists)
 
 ## **Graphics**
 * [Tags & Colors](https://github.com/RedMattis/BigSmall_Framework/wiki/Tags-&-Colours)
