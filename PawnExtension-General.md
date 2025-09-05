@@ -1,5 +1,3 @@
-# PawnExtension Filters
-
 ## Conditionals
 Conditionals can be used to trigger the activation of a **gene** if this PawnExtension is on it.
 
