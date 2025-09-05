@@ -13,8 +13,9 @@
 ## **Framework Features**
 * [Global Settings](https://github.com/RedMattis/BigSmall_Framework/wiki/Framework-Features)
 * [New Stats](https://github.com/RedMattis/BigSmall_Framework/wiki/Stats-and-ModExtensions)
-* [ModExtensions](https://github.com/RedMattis/BigSmall_Framework/wiki/Stats-and-ModExtensions)
 * [Sapient Animals](https://github.com/RedMattis/BigSmall_Framework/wiki/Sapient-Animals)
+
+## [**ModExtensions**](https://github.com/RedMattis/BigSmall_Framework/wiki/Stats-and-ModExtensions)
 
 ## **Filters**
 * [Blacklisting and Whitelisting](https://github.com/RedMattis/BigSmall_Framework/wiki/Blacklisting-and-Whitelisting-via-filter-lists)
