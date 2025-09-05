@@ -4,6 +4,7 @@
 * [Big and Small Genes Wiki](https://github.com/RedMattis/BigSmall_Genes/wiki)
 
 ## **Guide & Samples**
+* [Before you start](https://github.com/RedMattis/BigSmall_Framework/wiki/Before-you-start)
 * [Creating Custom Races with Big & Small Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=3360668794)
 
 ## **Design Bible**
