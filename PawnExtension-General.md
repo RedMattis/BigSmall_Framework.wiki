@@ -90,6 +90,23 @@ See also Apparent Gender (WIP, link)
 <forceGender>Female</forceGender>
 ```
 
+## Force Unarmed
+Pawn will only us unarmed, natural, or bionic melee attacks.
+
+```xml
+<forceUnarmed>true</forceUnarmed>
+```
+
+## is... Tag
+`isUnliving`, `isDeathlike`, `isMechanical`, `isBloodfeeder`, `isDrone` will make the pawn be considered to be of this type.
+
+The main purpose is to tell how other mechanics should interact with them. Unliving and Mechanical tagged pawns not being valid targets for bloodfeeding for example
+
+"Drone" makes the pawn care less about death and other care less about their death. It is intended for some insect castes or non-sapient robots.
+
+## No Family Relations
+`noFamilyRelations` will make the pawn not get family relations. Suitable for drones or robots, etc. who will instead get a weaker "Creator" relation.
+
 ## Pawn diet
 Sets which diet a pawn should have. If there are multiple PawnExtensions with different diets they will be combined
 
@@ -101,34 +118,6 @@ _(note: this should probably have its own section)_
 ```xml
 <pawnDiet>BS_EverythingAndFuel</pawnDiet>
 <pawnDietRacialOverride>true</pawnDietRacialOverride>
-```
-
-## Force Unarmed
-Pawn will only us unarmed, natural, or bionic melee attacks.
-
-```xml
-<forceUnarmed>true</forceUnarmed>
-```
-
-## Disable Facial Animations
-Disables facial animations from Nal's Facial Animation mod on this pawn.
-
-Useful if you have a custom head.
-
-```xml
-<disableFacialAnimations>true</disableFacialAnimations>
-```
-
-## Disable Facial Animations++
-Let you disable specific facial animation features. For example the below example will show only the head and brows.
-
-Note: Nal's mod will still yeet the actual custom head you define, so you may need to apply graphics via other nodes.
-
-```xml
-<facialDisabler>
-  <headName>retain</headName>
-  <browName>retain</browName>
-</facialDisabler>
 ```
 
 # Race Hediff Specific (PawnExtension)
