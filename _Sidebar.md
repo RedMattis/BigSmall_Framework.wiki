@@ -20,7 +20,7 @@
 ## [**ModExtensions**](https://github.com/RedMattis/BigSmall_Framework/wiki/ModExtensions)
 * ### Pawn Extension
   * [General](https://github.com/RedMattis/BigSmall_Framework/wiki/PawnExtension-General)
-  * [Pawn Appearance & Rendering](https://github.com/RedMattis/BigSmall_Framework/wiki/Rendering-Settings)
+  * [Pawn Graphics](https://github.com/RedMattis/BigSmall_Framework/wiki/Rendering-Settings)
   * [Diet](https://github.com/RedMattis/BigSmall_Framework/wiki/Pawn-Diet)
   * [Filters and forced conditions](https://github.com/RedMattis/BigSmall_Framework/wiki/Filters-and-forced-conditions)
   * [Apparel Restrictions](https://github.com/RedMattis/BigSmall_Framework/wiki/Apparel-Restrictions)
