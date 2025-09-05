@@ -3,6 +3,8 @@
 # PawnExtension
 The PawnExtension can be applied to Traits, Genes, and Hediffs, and contains a large part of the Big & Small Framework's features.
 
+Sometimes the order matters. PawnExtensions on (non-race) hediffs take priority over others when there is a conflict. The `priority` value can be set to override this.
+
 If you for example want to make a bionic, gene, or race which cannot get "disfigured" you can set preventDisfigurement in a ModExtension tagged with it's class:
 
 ```xml
