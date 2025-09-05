@@ -34,6 +34,8 @@ You can declare `<noClothes>true</noClothes>`, `noArmor`, `absolutelyNothing` or
 Apparel excluded via the quick options can be overriden with "allowlists" if you need to get specific items through.
 
 ## Filter
+See [Blacklisting and Whitelisting](https://github.com/RedMattis/BigSmall_Framework/wiki/Blacklisting-and-Whitelisting-via-filter-lists) for an explanation on filters.
+
 You can filter apparel based on `tags`, `apparelLayers`, and `bodyPartGroups`.
 
 If you absolutely don't want a particular apparel to be used, put it in the "banlist" since this will prevent the setting being overridden by genes or hediffs.
