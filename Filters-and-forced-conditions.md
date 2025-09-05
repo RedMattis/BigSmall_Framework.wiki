@@ -9,7 +9,7 @@ Conditionals can be used to trigger the activation of a **gene** if this PawnExt
 <conditionals>
   <li Class="BigAndSmall.ConditionalStatAffecter_PsychicSensitivityNormal" />
 </conditionals>
-`` 
+```
 
 ## ThingDef Swap (Race Swap)
 When found/activated this may try to swap the thing of a pawn into the supplied ThingDef or a hybrid version if one exists.
