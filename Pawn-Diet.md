@@ -1,7 +1,7 @@
-## Pawn diet
+## Pawn Extension's Pawn diet setting.
 This is a [PawnExtension](https://github.com/RedMattis/BigSmall_Framework/wiki/PawnExtension-General) attribute
 
-It sets which diet a pawn should have. If there are multiple PawnExtensions with different diets they will be combined
+It sets which diet a pawn should have. If there are multiple PawnExtensions with different diets they will be combined. Note that the Big and Small Framework has a few included already. Notably `BS_Carnivore`, `BS_Herbivore`.
 
 `pawnDietRacialOverride` if set o true will make the diet override a "racial" pawn diet.
 
