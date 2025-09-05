@@ -34,8 +34,6 @@ You can declare `<noClothes>true</noClothes>`, `noArmor`, `absolutelyNothing` or
 Apparel excluded via the quick options can be overriden with "allowlists" if you need to get specific items through.
 
 ## Filter
-See [Blacklisting and Whitelisting](https://github.com/RedMattis/BigSmall_Framework/wiki/Blacklisting-and-Whitelisting-via-filter-lists) for an explanation on filters.
-
 You can filter apparel based on `tags`, `apparelLayers`, and `bodyPartGroups`.
 
 If you absolutely don't want a particular apparel to be used, put it in the "banlist" since this will prevent the setting being overridden by genes or hediffs.
@@ -43,6 +41,8 @@ If you absolutely don't want a particular apparel to be used, put it in the "ban
 If an apparel item fails filtering the player will be informed when trying to equip the item. It will also be automatically removed from the pawn.
 
 If a raider should happen to somehow still spawn with the item it will get deleted silently, while player-controlled pawns will drop it on the floor.
+
+See [Blacklisting and Whitelisting](https://github.com/RedMattis/BigSmall_Framework/wiki/Blacklisting-and-Whitelisting-via-filter-lists) for an explanation on filters.
 
 ## Apparel without the proper tags
 If a piece of apparel lacks the tags you want then it is easy to patch it onto them with an "Always Success" patch like the below.
