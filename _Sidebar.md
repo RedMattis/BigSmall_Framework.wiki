@@ -16,7 +16,7 @@
 * [Blacklisting and Whitelisting](https://github.com/RedMattis/BigSmall_Framework/wiki/Blacklisting-and-Whitelisting-via-filter-lists)
 * [ModExtensions](https://github.com/RedMattis/BigSmall_Framework/wiki/Stats-and-ModExtensions)
 
-### **Race Framework**
+#### **Race Framework**
 * [Sapient Animals](https://github.com/RedMattis/BigSmall_Framework/wiki/Sapient-Animals)
 * [Apparel Rerstriction](https://github.com/RedMattis/BigSmall_Framework/wiki/Apparel-Restrictions)
 
