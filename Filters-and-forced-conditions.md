@@ -1,5 +1,25 @@
 # PawnExtension Filters
 
+## Conditionals
+Conditionals can be used to trigger the activation of a **gene** if this PawnExtension is on it.
+
+`invert` can be used to invert the condition.
+
+```xml
+<conditionals>
+  <li Class="BigAndSmall.ConditionalStatAffecter_PsychicSensitivityNormal" />
+</conditionals>
+`` 
+
+## ThingDef Swap (Race Swap)
+When found/activated this may try to swap the thing of a pawn into the supplied ThingDef or a hybrid version if one exists.
+
+`forceThingDefSwap` can be defined if you want to force the change and not let pre-existing races or hybrids interfere.
+
+```xml
+<thingDefSwap>BS_Centaur</thingDefSwap>
+```xml
+
 ## Apply Hediff to Body
 Applies a Hediff to the pawn. It can contain conditions.
 
