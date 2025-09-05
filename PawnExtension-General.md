@@ -16,15 +16,14 @@ When found/activated this may try to swap the thing of a pawn into the supplied 
 <thingDefSwap>BS_Centaur</thingDefSwap>
 ```
 
-## Parent activation status toggling
-Conditionals can be used to trigger the activation of a **gene** if this PawnExtension is on it.
-
-`invert` can be used to invert the condition.
+## Aptitudes
+Modifies the base-skill of a pawn.
 
 ```xml
-<conditionals>
-  <li Class="BigAndSmall.ConditionalStatAffecter_PsychicSensitivityNormal" />
-</conditionals>
+<aptitudes>
+  <Cooking>5</Cooking>
+  <Crafting>4</Crafting>
+</aptitudes>
 ```
 
 ## Apply Hediff to Body
@@ -69,16 +68,6 @@ If disable the pawn won't be able to use tools or weapons.
 <canWieldThings>false</canWieldThings>
 ```
 
-## Aptitudes
-Modifies the base-skill of a pawn.
-
-```xml
-<aptitudes>
-  <Cooking>5</Cooking>
-  <Crafting>4</Crafting>
-</aptitudes>
-```
-
 ## Force Gender
 Forces the gender of a pawn.
 
@@ -107,17 +96,26 @@ The main purpose is to tell how other mechanics should interact with them. Unliv
 ## No Family Relations
 `noFamilyRelations` will make the pawn not get family relations. Suitable for drones or robots, etc. who will instead get a weaker "Creator" relation.
 
-## Pawn diet
-Sets which diet a pawn should have. If there are multiple PawnExtensions with different diets they will be combined
+## Parent activation status toggling
+Conditionals can be used to trigger the activation of a **gene** if this PawnExtension is on it.
 
-_(WIP explain this when the proper diet section is done)_
+`invert` can be used to invert the condition.
 
-`pawnDietRacialOverride` if set o true will make the diet override a "racial" pawn diet.
-
-_(note: this should probably have its own section)_
 ```xml
-<pawnDiet>BS_EverythingAndFuel</pawnDiet>
-<pawnDietRacialOverride>true</pawnDietRacialOverride>
+<conditionals>
+  <li Class="BigAndSmall.ConditionalStatAffecter_PsychicSensitivityNormal" />
+</conditionals>
+```
+
+## Gene-Parent activation
+If this PawnExtension is attached to a gene then the `conditionarls` attribute can be used to control whether it should be active or not.
+
+`invert` can be used to invert the condition.
+
+```xml
+<conditionals>
+  <li Class="BigAndSmall.ConditionalStatAffecter_PsychicSensitivityNormal" />
+</conditionals>
 ```
 
 # Race Hediff Specific (PawnExtension)
