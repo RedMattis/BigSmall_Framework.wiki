@@ -93,11 +93,13 @@ See also Apparent Gender (WIP, link)
 ```
 
 ## Pawn diet
-Sets which diet a pawn should have. If there are multiple PawnExtensions with different diets they will be combined (WIP explain this when the proper diet section is done)
+Sets which diet a pawn should have. If there are multiple PawnExtensions with different diets they will be combined
+
+_(WIP explain this when the proper diet section is done)_
 
 `pawnDietRacialOverride` if set o true will make the diet override a "racial" pawn diet.
 
-(note: this should probably have its own section)
+_(note: this should probably have its own section)_
 ```xml
 <pawnDiet>BS_EverythingAndFuel</pawnDiet>
 <pawnDietRacialOverride>true</pawnDietRacialOverride>
