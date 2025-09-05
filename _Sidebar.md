@@ -18,8 +18,10 @@
 
 ## [**ModExtensions**](https://github.com/RedMattis/BigSmall_Framework/wiki/ModExtensions)
 
+
 ## **Filters**
 * [Blacklisting and Whitelisting](https://github.com/RedMattis/BigSmall_Framework/wiki/Blacklisting-and-Whitelisting-via-filter-lists)
+* [Filters and forced conditions](https://github.com/RedMattis/BigSmall_Framework/wiki/Filters-and-forced-conditions)
 * [Apparel Rerstriction](https://github.com/RedMattis/BigSmall_Framework/wiki/Apparel-Restrictions)
 
 ## **Graphics**
