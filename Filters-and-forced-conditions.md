@@ -176,27 +176,27 @@ If the PawnExtension that adds it gets removed the hediff gets removed as well
 Force-adds a trait to the pawn. Intended to be used by races.
 
 ```xml
-<forcedTraits ><li>Tough</li></forcedTraits >
+<forcedTraits><li>Tough</li></forcedTraits >
 ```
 
 ## Forced Endogenes
 Force-adds a endo-gene to the pawn. Intended to be used by races.
 
 ```xml
-<forcedEndogenes ><li>Robust</li></forcedEndogenes >
+<forcedEndogenes><li>Robust</li></forcedEndogenes >
 ```
 
 ## Immutable Endogenes
 Force-adds a endo-gene to the pawn, if a clashing gene would overwrite the gene it gets removed instead. Intended to be used by races.
 
 ```xml
-<immutableEndogenes ><li>Nose_Pig</li></immutableEndogenes >
+<immutableEndogenes><li>Nose_Pig</li></immutableEndogenes >
 ```
 
 ## Forced Xenogenes
 Force-adds a xeno-gene to the pawn. Intended to be used by races.
 
 ```xml
-<forcedXenogenes ><li>FireSpew</li></forcedXenogenes >
+<forcedXenogenes><li>FireSpew</li></forcedXenogenes >
 ```
 
