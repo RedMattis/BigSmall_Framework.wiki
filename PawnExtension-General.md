@@ -1,12 +1,10 @@
-## Conditionals
-Conditionals can be used to trigger the activation of a **gene** if this PawnExtension is on it.
+## Frequent Update
+When set to true it will make the pawn update more often. This is useful if you have filters that need to evaluate every now and then, such as adding hediffs based on the severity of how drunk the pawn is.
 
-`invert` can be used to invert the condition.
+Note: Adding or removing a hediff will already force updates, so no need to add it unless you need to check state data like severity or time of day.
 
 ```xml
-<conditionals>
-  <li Class="BigAndSmall.ConditionalStatAffecter_PsychicSensitivityNormal" />
-</conditionals>
+<frequentUpdate>true</frequentUpdate>
 ```
 
 ## ThingDef Swap (Race Swap)
@@ -16,6 +14,17 @@ When found/activated this may try to swap the thing of a pawn into the supplied 
 
 ```xml
 <thingDefSwap>BS_Centaur</thingDefSwap>
+```
+
+## Parent activation status toggling
+Conditionals can be used to trigger the activation of a **gene** if this PawnExtension is on it.
+
+`invert` can be used to invert the condition.
+
+```xml
+<conditionals>
+  <li Class="BigAndSmall.ConditionalStatAffecter_PsychicSensitivityNormal" />
+</conditionals>
 ```
 
 ## Apply Hediff to Body
@@ -51,15 +60,6 @@ Similar to the above, but specifies a part to add it to.
     </bodyparts>
   </li>
 </applyPartHediff>
-```
-
-## Null thoughts
-Anything on this list will be set to supress the thought, similar to how traits/genes disable thoughts in vanilla.
-
-```xml
-<nullsThoughts>
-  <li>Pain</li>
-</nullsThoughts>
 ```
 
 ## Can wield things
@@ -129,32 +129,6 @@ Note: Nal's mod will still yeet the actual custom head you define, so you may ne
   <headName>retain</headName>
   <browName>retain</browName>
 </facialDisabler>
-```
-
-## Frequent Update
-Not a filter or forced condition, but mentioned here because of its relevance to them
-
-This node will make the pawn update more often. This is useful if you have filters that need to evaluate every now and then, such as adding hediffs based on the severity of how drunk the pawn is.
-
-Note: Adding or removing a hediff will already force updates, so no need to add it unless you need to check state data like severity or time of day.
-
-```xml
-<frequentUpdate>true</frequentUpdate>
-```
-
-## Gene Filters 
-Filters a gene on a pawn. Especially useful for races. To prevent genes entirely you can specify an empty whitelist.
-
-The similar `activeGeneFilters` which works identically, but instead of removing it disables the gene.
-
-You may also filter by tag or category using `geneCategoryFilters`, `geneTagFilters`, `activeGeneCategoryFilters`, `activeGeneTagFilters`
-
-```xml
-<geneFilters>
-  <blacklist>
-    <li MayRequire="Ludeon.Rimworld.Biotech">Body_Fat</li>
-  </blacklist>
-</geneFilters>
 ```
 
 # Race Hediff Specific (PawnExtension)
