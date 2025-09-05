@@ -17,7 +17,7 @@
 * [ModExtensions](https://github.com/RedMattis/BigSmall_Framework/wiki/Stats-and-ModExtensions)
 
 ### **Race Framework**
-* [Sapient Animals and Mechanoids](https://github.com/RedMattis/BigSmall_Framework/wiki/Framework-Features)
+* [Sapient Animals](https://github.com/RedMattis/BigSmall_Framework/wiki/Sapient-Animals)
 * [Apparel Rerstriction](https://github.com/RedMattis/BigSmall_Framework/wiki/Apparel-Restrictions)
 
 ## **Graphics**
