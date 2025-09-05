@@ -5,7 +5,7 @@
 
 ## **Guide & Samples**
 * [Before you start](https://github.com/RedMattis/BigSmall_Framework/wiki/Before-you-start)
-* [Creating Custom Races (Neko-Harpy Sample)](https://steamcommunity.com/sharedfiles/filedetails/?id=3360668794)
+* [Creating Custom Races (Neko-Harpy)](https://steamcommunity.com/sharedfiles/filedetails/?id=3360668794)
 
 ## **Design Bible**
 * [Race & Xenotype Design](https://github.com/RedMattis/BigSmall_Framework/wiki/Race-&-Xenotype-Design-Advice)
