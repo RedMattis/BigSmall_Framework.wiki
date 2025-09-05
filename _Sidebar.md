@@ -12,7 +12,6 @@
 
 ## **Framework Features**
 * [Global Settings](https://github.com/RedMattis/BigSmall_Framework/wiki/Framework-Features)
-
 * [Sapient Animals](https://github.com/RedMattis/BigSmall_Framework/wiki/Sapient-Animals)
 
 ## [Stats and StatDefs](https://github.com/RedMattis/BigSmall_Framework/wiki/Stats-and-StatDefs)
