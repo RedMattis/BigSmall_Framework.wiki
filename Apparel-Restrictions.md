@@ -42,6 +42,9 @@ If an apparel item fails filtering the player will be informed when trying to eq
 
 If a raider should happen to somehow still spawn with the item it will get deleted silently, while player-controlled pawns will drop it on the floor.
 
+## Apparel without the proper tags
+If a piece of apparel lacks the tags you want then it is easy to patch it onto them with an "Always Success" patch like the below.
+
 Example of safely adding a new "BS_RoyalAndIdeologyHats" tag to apparel without them.
 ```xml
   <Operation Class="PatchOperationAdd">
