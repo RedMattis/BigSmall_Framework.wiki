@@ -14,8 +14,9 @@
 * [Global Settings](https://github.com/RedMattis/BigSmall_Framework/wiki/Framework-Features)
 * [Sapient Animals and Mechanoids](https://github.com/RedMattis/BigSmall_Framework/wiki/Framework-Features)
 * [New Stats](https://github.com/RedMattis/BigSmall_Framework/wiki/Stats-and-ModExtensions)
-* [ModExtensions](https://github.com/RedMattis/BigSmall_Framework/wiki/Stats-and-ModExtensions)
 * [Apparel Rerstriction](https://github.com/RedMattis/BigSmall_Framework/wiki/Apparel-Restrictions)
+* [Blacklisting and Whitelisting](https://github.com/RedMattis/BigSmall_Framework/wiki/Blacklisting-and-Whitelisting-via-filter-lists)
+* [ModExtensions](https://github.com/RedMattis/BigSmall_Framework/wiki/Stats-and-ModExtensions)
 
 ## **Graphics**
 * [Tags & Colors](https://github.com/RedMattis/BigSmall_Framework/wiki/Tags-&-Colours)
