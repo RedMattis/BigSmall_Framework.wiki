@@ -19,6 +19,7 @@
 ## [**ModExtensions**](https://github.com/RedMattis/BigSmall_Framework/wiki/ModExtensions)
 * [Forced conditions and filters](https://github.com/RedMattis/BigSmall_Framework/wiki/Forced-conditions-and-filters)
 * [Apparel Restrictions](https://github.com/RedMattis/BigSmall_Framework/wiki/Apparel-Restrictions)
+* [Babies and birth](https://github.com/RedMattis/BigSmall_Framework/wiki/Babies-and-birth)
 
 ## **Filtering**
 * [Blacklisting and Whitelisting](https://github.com/RedMattis/BigSmall_Framework/wiki/Blacklisting-and-Whitelisting-via-filter-lists)
