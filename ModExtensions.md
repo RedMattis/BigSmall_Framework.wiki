@@ -13,17 +13,17 @@ If you for example want to make a bionic, gene, or race which cannot get "disfig
 </modExtensions>
 ```
 
-[PawnExtension source](https://github.com/RedMattis/BigSmall_Framework/blob/main/1.6/Main/Source/BetterPrerequisites/ModExtensions/PawnExtension.cs)
+[PawnExtension source](https://github.com/RedMattis/BigSmall_Framework/blob/main/1.6/Base/Source/BigSmallFramework/ModExtensions/PawnExtension.cs)
 
 # PawnKindExtension
 This is a small extension which lets you modify pawnkinds in a few way. For example give them extra psylink levels, genes, and so on.
 
-[PawnKindExtension source](https://github.com/RedMattis/BigSmall_Framework/blob/main/1.5/Main/Source/BetterPrerequisites/ModExtensions/PawnKindExtension.cs)
+[PawnKindExtension source](https://github.com/RedMattis/BigSmall_Framework/blob/main/1.6/Base/Source/BigSmallFramework/ModExtensions/PawnKindExtension.cs)
 
 # XenotypeExtension
 Mostly relevant of you have a xenotype you want to always spawn in as a particular race, or if you are setting up morphs such as insect castes or were-creatures.
 
-[XenotypeExtension source](https://github.com/RedMattis/BigSmall_Framework/blob/main/1.5/Main/Source/BetterPrerequisites/ModExtensions/XenotypeExtension.cs)
+[XenotypeExtension source](https://github.com/RedMattis/BigSmall_Framework/blob/main/1.6/Base/Source/BigSmallFramework/ModExtensions/XenotypeExtension.cs)
 
 # Other
 There are a few other extensions, such as the extension for pilotable pawns. The best way to figure them out is to track down their associated gene and see how they are set up.
