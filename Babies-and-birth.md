@@ -31,7 +31,7 @@ Setting this to 3 or 10 is a good way to handle races with newborn which a more 
 <babyStartAge>20</babyStartAge>
 ```
 
-# Pregnancy Speed
+## Pregnancy Speed
 Speeds up pregnancy. Mostly for genes since custom races can simply define the pregnancy time in their ThingDef.
 
 ```xml
