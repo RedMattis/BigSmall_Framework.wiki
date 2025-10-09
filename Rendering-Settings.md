@@ -1,5 +1,5 @@
 ## Trait icon
-This completely optional (and slightly confusingly named) entry can be set to an icon. If so it will display the PawnRenderNode's description and icon in the Custom Race UI.
+This completely optional (and slightly confusingly named) entry can be set to an icon. If so, it will display the PawnRenderNode's description and icon in the Custom Race UI.
 
 ## Body Paths
 Used to change the textures of the pawn's body. This is very useful for custom races since it is an easy way to give them new textures.
@@ -57,7 +57,8 @@ Lets you make a pawn render as a specific gender regardless of their actual gend
 
 Alternatively `invertApparentGender` can be used to instead invert what gender they will render as.
 ```xml
-<apparentGender>Female</apparentGender>```
+<apparentGender>Female</apparentGender>
+```
 
 
 ## Remove Tattoos
@@ -89,7 +90,8 @@ _Technically_ this is an offset to a multiplier.
 Turns off atlas caching on the pawn. If your pawn has graphics that stick out significantly setting this will prevent them from being cropped
 
 ```xml
-<renderCacheOff>true</renderCacheOff>```
+<renderCacheOff>true</renderCacheOff>
+```
 
 ## Head Scaling Control
 `preventHeadScaling`
