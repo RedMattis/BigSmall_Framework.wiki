@@ -27,6 +27,22 @@ Mostly relevant if you have a xenotype you want to always spawn in as a particul
 
 [XenotypeExtension source](https://github.com/RedMattis/BigSmall_Framework/blob/main/1.6/Base/Source/BigSmallFramework/ModExtensions/XenotypeExtension.cs)
 
+# Flagger
+General node used to trigger stuff. Mostly used to set textures/colours using more advanced logic.
+
+The below is an example of what flaggs can do.
+**Knight of the Domain Armour** (example)
+_This suit of empire power armour uses an early version of the modern bio-coding system._
+* The armour always shows the faction symbol of the wearer on the chest of the armour.
+The colour reflects their rank.
+* If worn by a low ranking member it will be white
+* If worn by a knight or higher it will have blue highlights and a cloak
+* If worn by a noble it will golden with red highlight and a red cloak
+* If worn by a unranked person will be a rusty grey.
+* If worn by a deserter it will be white & black with a torn red cloak.
+[](https://github.com/RedMattis/BigSmall_Framework/wiki/Tags-&-Colours)
+
+
 # Other
 There are a few other extensions, such as the extension for pilotable pawns. The best way to figure them out is to track down their associated gene and see how they are set up.
 
