@@ -76,4 +76,9 @@ Here is an example:
 </BigAndSmall.NewFoodCategory>
 ```
 
+## I want to Eat Wood!
+And you can. One common solution used by mods is to patch a nutritional value unto wooden logs or chemfuel (or use a Harmony patch; safer, more controllable, but less performant complex). You can then combine that with a `BigAndSmall.NewFoodCategory` to stop others from eating it.
+
+However if you can fit it into your lore I'd suggest using derived items like "wood-grain meals" or something. That way you don't run the risk of similar mods with different design intents clashing with you.
+
 [Source Code](https://github.com/RedMattis/BigSmall_Framework/tree/main/1.6/Base/Source/BigSmallFramework/Diet)
