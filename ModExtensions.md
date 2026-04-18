@@ -1,7 +1,7 @@
 `modExtensions` is a special xml entry that can be added to most entries in RimWorld. The modExtensions mentioned here and in other places are added as list items "li" to this entry. When added in the right place they will be picked up and used by this framework.
 
 # PawnExtension
-The PawnExtension can be applied to Traits, Genes, and Hediffs, and contains a large part of the Big & Small Framework's features.
+The PawnExtension can be applied to Traits, Genes, Hediffs, PawnKinds, ThingDefs (E.g. "Human", "AnimeWaifu_png", "Militor"), and Royalty-style Ranks, and contains a large part of the Big & Small Framework's features.
 
 Sometimes the order matters. PawnExtensions on (non-race) hediffs take priority over others when there is a conflict. The `priority` value can be set to override this.
 
