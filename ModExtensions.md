@@ -28,7 +28,9 @@ Mostly relevant if you have a xenotype you want to always spawn in as a particul
 [XenotypeExtension source](https://github.com/RedMattis/BigSmall_Framework/blob/main/1.6/Base/Source/BigSmallFramework/ModExtensions/XenotypeExtension.cs)
 
 # Flagger
-General node used to trigger stuff. Mostly used to set textures/colours using more advanced logic.
+General node used to trigger stuff. 
+
+Mostly used to set [textures/colours](https://github.com/RedMattis/BigSmall_Framework/wiki/Tags-&-Colours) using external conditions.
 
 The below is an example of what flaggs can do.
 **Knight of the Domain Armour** (example)
@@ -43,7 +45,8 @@ The colour reflects their rank.
 * If worn by a noble it will golden with red highlight and a red cloak
 * If worn by a unranked person will be a rusty grey.
 * If worn by a deserter it will be white & black with a torn red cloak.
-[](https://github.com/RedMattis/BigSmall_Framework/wiki/Tags-&-Colours)
+
+
 
 
 # Other
