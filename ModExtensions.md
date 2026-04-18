@@ -33,8 +33,11 @@ General node used to trigger stuff. Mostly used to set textures/colours using mo
 The below is an example of what flaggs can do.
 **Knight of the Domain Armour** (example)
 _This suit of empire power armour uses an early version of the modern bio-coding system._
+
 * The armour always shows the faction symbol of the wearer on the chest of the armour.
+
 The colour reflects their rank.
+
 * If worn by a low ranking member it will be white
 * If worn by a knight or higher it will have blue highlights and a cloak
 * If worn by a noble it will golden with red highlight and a red cloak
