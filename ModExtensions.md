@@ -16,6 +16,7 @@ If you for example want to make a bionic, gene, or race which cannot get "disfig
 ```
 
 [PawnExtension source](https://github.com/RedMattis/BigSmall_Framework/blob/main/1.6/Base/Source/BigSmallFramework/ModExtensions/PawnExtension.cs)
+This particular source file is quite documented with comments, so even if you've never looked at code/C# before in your life it will likely be helpful in figuring out what/how you can do things with this framework. :)
 
 # PawnKindExtension
 This is a small extension which lets you modify pawnkinds in a few way. For example give them extra psylink levels, genes, and so on.
