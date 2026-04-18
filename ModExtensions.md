@@ -30,7 +30,11 @@ Mostly relevant if you have a xenotype you want to always spawn in as a particul
 # Flagger
 General node used to trigger stuff. 
 
-Mostly used to set [textures/colours](https://github.com/RedMattis/BigSmall_Framework/wiki/Tags-&-Colours) using external conditions.
+Mostly used to set [textures/colours](https://github.com/RedMattis/BigSmall_Framework/wiki/Tags-&-Colours) using complex external conditions.
+
+Stuff like checking ideology, prisoner status, etc. does not require the Flagger.
+
+The flagger is useful when you want ranks, hediffs/bionics, injuries, apparel, genes, etc. to modify behaviour.
 
 The below is an example of what flaggs can do.
 **Knight of the Domain Armour** (example)
