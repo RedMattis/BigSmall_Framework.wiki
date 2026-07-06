@@ -26,7 +26,7 @@ Lets you set the body type to be used by a pawn based on its gender and age stat
 ```xml
 <bodyTypes>
   <FemaleBB>Male,Adult</FemaleBB>
-  <Hulk>Male,Adult</FemaleBB>
+  <Hulk>Female,Adult</Hulk>
 </bodyTypes>
 ```
 
