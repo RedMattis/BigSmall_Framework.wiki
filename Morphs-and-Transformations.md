@@ -88,7 +88,7 @@ Anyway... Let's go!
     <!-- What happens when the morph triggers -->
     <morphTargets>
       <li>
-        <!-- Remove malaria. This also prevents it constantly refiring -->
+        <!-- Remove malaria. This also prevents it constantly refiring even if didn't have the disallowedHediffs -->
         <removeHediffs>
           <li>Malaria</li>
         </removeHediffs>
