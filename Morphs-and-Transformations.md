@@ -6,7 +6,9 @@ The framework essentially has two varieties.
 ## Auto-generated morphs
 The framework can auto-generate a simple type of gene-morphs of the variety used by [Big & Small Xeno Insectoid Hive](https://steamcommunity.com/sharedfiles/filedetails/3328812977).
 
-This type of morph does not require touching C# code, instead there are genes which declare the trigger for a "directional" morph, and genes which target a xenotype for one of those directions.
+This type of morph does not necessarily even require touching XML beyond adding genes to your xenotypes. In fact when enabled morph genes can be set up in-game.
+
+For this type of morph there are genes which declare the trigger for a "directional" morph, and genes which target a xenotype for one of those directions.
 
 ### Xeno Princess Example
 The `Xeno princess` has the `Xeno Queen Metamorph`. This is a "forward" morph.
@@ -19,3 +21,53 @@ In practice this means that children of the princess (or more plausibly xeno que
 
 The chance of specific morphs triggering as well as locking morphs to genders can be set via a fully optional extension on the Xenotypes.
 
+## Custom Morphs
+Custom morphs require XML which goes into the PawnExtension. It is possible to set up this type of morph without needing Biotech.
+
+
+### MorphTarget
+Morphtargets essentially tell the system what you want to do when a morph is triggered.
+Change their Thing-Race? Change genes or the xenotype? Apply Hediffs? Change traits?
+
+The avilable properties as of writing at the following
+```cs
+public ThingDef raceThingDef = null;
+public XenotypeDef xenotype;
+public XenotypeDef fakeXenotype;
+public List<HediffDef> hediffs;
+public List<HediffToBodypart> hediffsToParts;
+public List<GeneDef> endoGenes;
+public List<GeneDef> xenoGenes;
+public List<GeneDef> removeGenes;
+public List<HediffDef> removeHediffs;
+public List<TraitDef> addTraits;
+public List<GeneticTraitData> addTraitsDegree;
+public List<TraitDef> removeTraits;
+```
+
+### MorphSettings
+Morph settings tell the system when to perform a morph. For custom morphs you likely want to set `isStandalone` to true. This means it will look only for morph targets on itself and will ignore the metamorph/retromorph behaviour
+```xml
+  <modExtensions>
+    <li Class="BigAndSmall.PawnExtension">
+      <morphSettings>
+        <isStandalone>true</isStandalone>
+        ...
+      </morphSettings>
+    
+      <morphTargets>
+        <li>
+          ...
+        </li>
+      </morphTargets>
+    </li>
+  </modExtensions>
+```
+Beyond that you can set most types of triggers. Require certain hediffs, certain races, genes, ages, stat conditions (e.g. "the map light level is above 0.4"). and so forth.
+
+If you need the system to frequently check for changes (e.g. map light level) set the `<requiresFrequentChecks>true</requiresFrequentChecks>`.
+
+### WARNING
+When setting up custom morphs ensure the triggers in your morph settings cannot re-trigger. Otherwise it will just keep trying to apply your morph.
+
+For example if you set your character to gain a new hediff, (say: `improved mechanites`) if they got fiberous mechanites I'd suggest either removing the fiberous mechanites as part of the changes or make your morph settings exclude morphs if it already finds the `improved mechanites`.
