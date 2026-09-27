@@ -25,6 +25,7 @@
   * [Filters and forced conditions](https://github.com/RedMattis/BigSmall_Framework/wiki/Filters-and-forced-conditions)
   * [Apparel Restrictions](https://github.com/RedMattis/BigSmall_Framework/wiki/Apparel-Restrictions)
   * [Babies and birth](https://github.com/RedMattis/BigSmall_Framework/wiki/Babies-and-birth)
+  * [Morphs and Transformations](https://github.com/RedMattis/BigSmall_Framework/wiki/Morphs-and-Transformations)
 
 ## **Filtering**
 * [Blacklisting and Whitelisting](https://github.com/RedMattis/BigSmall_Framework/wiki/Blacklisting-and-Whitelisting-via-filter-lists)
