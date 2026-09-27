@@ -73,3 +73,17 @@ If you need the system to frequently check for changes (e.g. map light level) se
 When setting up custom morphs ensure the triggers in your morph settings cannot re-trigger. Otherwise it will just keep trying to apply your morph.
 
 For example if you set your character to gain a new hediff, (say: `improved mechanites`) if they got fiberous mechanites I'd suggest either removing the fiberous mechanites as part of the changes or make your morph settings exclude morphs if it already finds the `improved mechanites`.
+
+## When to use morphs/transformations
+Morphs are best used when you are making large changes to a character, especially permanent ones.
+
+I personally do not use morphs for things like temporary "angelic/demonic/werewolf"-forms preferring to instead apply a temporary Hediff with a PawnExtension, because I did not feel like physically giving the angel/demon/werewolf wings or tails was needed.
+
+That said the system certainly can do that, and I used to handle my own werewolves as
+
+## Gene toggles
+A special case worth mentioning.
+
+Pawnextensions on genes can conditionally toggles genes on or off using the prerequisite system. If you have a genes that toggles on or off each night this might be a more light-weight system.
+
+The prerequisite system can also be used to "chain" effects, and this was in fact how I made the first iteration of werewolves. It was dropped mostly because it got strange when children inherited only some of the "chained" genes. For something similar to Sanguophages which have genes dependent on a central gene (e.g. Hemogen User) this may be a very neat approach however.
