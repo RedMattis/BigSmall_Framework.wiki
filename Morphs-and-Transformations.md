@@ -119,7 +119,7 @@ Morphs are best used when you are making large changes to a character, especiall
 
 I personally do not use morphs for things like temporary "angelic/demonic/werewolf"-forms preferring to instead apply a temporary Hediff with a PawnExtension, because I did not feel like physically giving the angel/demon/werewolf wings or tails was needed.
 
-That said the system certainly can do that, and I used to handle my own werewolves as
+That said the system certainly can do that, and I used to handle my own werewolves at one point in the past.
 
 ## Gene toggles
 A special case worth mentioning.
