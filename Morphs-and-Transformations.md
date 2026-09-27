@@ -87,3 +87,5 @@ A special case worth mentioning.
 Pawnextensions on genes can conditionally toggles genes on or off using the prerequisite system. If you have a genes that toggles on or off each night this might be a more light-weight system.
 
 The prerequisite system can also be used to "chain" effects, and this was in fact how I made the first iteration of werewolves. It was dropped mostly because it got strange when children inherited only some of the "chained" genes. For something similar to Sanguophages which have genes dependent on a central gene (e.g. Hemogen User) this may be a very neat approach however.
+
+The [Imphilee](https://steamcommunity.com/workshop/filedetails/?id=2990674516) while apparently no longer functional used said system. Most likely because of changes since rimwrold 1.5, but it could probably still be used as a reference.
