@@ -67,14 +67,13 @@ If you need the system to frequently check for changes (e.g. map light level) se
     </morphSettings>
   
     <morphTargets>
-      <removeHediffs>
-        <li>Malaria</li>
-      </removeHediffs>
-      <hediffs>
-        <li>RadioActiveMosquitoPowersYeah</li>
-      </hediffs>
       <li>
-        <!--stuff-->
+        <removeHediffs>
+          <li>Malaria</li>
+        </removeHediffs>
+        <hediffs>
+          <li>RadioActiveMosquitoPowersYeah</li>
+        </hediffs>
       </li>
     </morphTargets>
   </li>
