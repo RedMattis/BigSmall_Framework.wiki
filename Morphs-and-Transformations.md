@@ -56,12 +56,14 @@ Beyond that you can set most types of triggers. Require certain hediffs, certain
 If you need the system to frequently check for changes (e.g. map light level) set the `<requiresFrequentChecks>true</requiresFrequentChecks>`.
 
 ### Example
-Apply the following to a... well, anything really. HediffDef. GeneDef. Race, etc.
+Apply the PawnExtension which B&S uses for most of its stuff can be applied to just about anything. (HediffDef, GeneDef, races, pawnkinds, royalty ranks...). You can have multiple of it on the same thing as well. 
 
-Teenage mosquito super hero
+Anyway... Let's go!
 ```xml
 <modExtensions>
+  <!-- This extension! Put it inside your Def of choice -->
   <li Class="BigAndSmall.PawnExtension">
+
 
     <!-- What triggers the morph -->
     <morphSettings>
@@ -81,6 +83,7 @@ Teenage mosquito super hero
         <li>RadioActiveMosquitoPowersYeah</li>
       </disallowedHediffs>
     </morphSettings>
+
 
     <!-- What happens when the morph triggers -->
     <morphTargets>
