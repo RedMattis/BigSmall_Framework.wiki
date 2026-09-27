@@ -1,6 +1,8 @@
 # What are morphs?
 Morphs are changes which activate when a certain trigger is met.
 
+For example turning into a werewolf at night, or setting up an insect-like caste system where offspring might be born as workers, warrior, or royal bugs.
+
 The framework essentially has two varieties.
 
 ## Auto-generated morphs
