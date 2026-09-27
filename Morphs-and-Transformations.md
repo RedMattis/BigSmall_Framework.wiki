@@ -47,27 +47,39 @@ public List<GeneticTraitData> addTraitsDegree;
 public List<TraitDef> removeTraits;
 ```
 
+
 ### MorphSettings
 Morph settings tell the system when to perform a morph. For custom morphs you likely want to set `isStandalone` to true. This means it will look only for morph targets on itself and will ignore the metamorph/retromorph behaviour
-```xml
-  <modExtensions>
-    <li Class="BigAndSmall.PawnExtension">
-      <morphSettings>
-        <isStandalone>true</isStandalone>
-        ...
-      </morphSettings>
-    
-      <morphTargets>
-        <li>
-          ...
-        </li>
-      </morphTargets>
-    </li>
-  </modExtensions>
-```
+
 Beyond that you can set most types of triggers. Require certain hediffs, certain races, genes, ages, stat conditions (e.g. "the map light level is above 0.4"). and so forth.
 
 If you need the system to frequently check for changes (e.g. map light level) set the `<requiresFrequentChecks>true</requiresFrequentChecks>`.
+
+### Example
+```xml
+<modExtensions>
+  <li Class="BigAndSmall.PawnExtension">
+    <morphSettings>
+      <isStandalone>true</isStandalone>
+      <requiredHediffs>
+        <li>Malaria</li>
+      </requiredHediffs>
+    </morphSettings>
+  
+    <morphTargets>
+      <removeHediffs>
+        <li>Malaria</li>
+      </removeHediffs>
+      <hediffs>
+        <li>RadioActiveMosquitoPowersYeah</li>
+      </hediffs>
+      <li>
+        <!--stuff-->
+      </li>
+    </morphTargets>
+  </li>
+</modExtensions>
+```
 
 ### WARNING
 When setting up custom morphs ensure the triggers in your morph settings cannot re-trigger. Otherwise it will just keep trying to apply your morph.
