@@ -57,25 +57,48 @@ If you need the system to frequently check for changes (e.g. map light level) se
 
 ### Example
 Apply the following to a... well, anything really. HediffDef. GeneDef. Race, etc.
+
+Teenage mosquito super hero
 ```xml
 <modExtensions>
   <li Class="BigAndSmall.PawnExtension">
 
+    <!-- What triggers the morph -->
     <morphSettings>
+      <!-- Means we're only triggering effects on ourselves instead of using the retro/metamorph system -->
       <isStandalone>true</isStandalone>
+
+      <!-- Trigger the morph if the Malaria health condition is found -->
       <requiredHediffs>
         <li>Malaria</li>
       </requiredHediffs>
+
+      <!-- ...and we're younger than 18 -->
+      <morphUnderAge>18</morphUnderAge>
+
+      <!-- ...and we don't already the thing we want to apply -->
+      <disallowedHediffs>
+        <li>RadioActiveMosquitoPowersYeah</li>
+      </disallowedHediffs>
     </morphSettings>
-  
+
+    <!-- What happens when the morph triggers -->
     <morphTargets>
       <li>
+        <!-- Remove malaria. This also prevents it constantly refiring -->
         <removeHediffs>
           <li>Malaria</li>
         </removeHediffs>
+
+        <!-- Add radioactive mosquito powers -->
         <hediffs>
           <li>RadioActiveMosquitoPowersYeah</li>
         </hediffs>
+
+        <!-- Add a trait, because why not. Radioative mutant ninja mosquitos! -->
+        <addTraits>
+          <li>RadioactiveNinjaSomething</li>
+        </addTraits>
       </li>
     </morphTargets>
 
