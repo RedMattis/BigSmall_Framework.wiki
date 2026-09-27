@@ -56,9 +56,11 @@ Beyond that you can set most types of triggers. Require certain hediffs, certain
 If you need the system to frequently check for changes (e.g. map light level) set the `<requiresFrequentChecks>true</requiresFrequentChecks>`.
 
 ### Example
+Apply the following to a... well, anything really. HediffDef. GeneDef. Race, etc.
 ```xml
 <modExtensions>
   <li Class="BigAndSmall.PawnExtension">
+
     <morphSettings>
       <isStandalone>true</isStandalone>
       <requiredHediffs>
@@ -76,6 +78,7 @@ If you need the system to frequently check for changes (e.g. map light level) se
         </hediffs>
       </li>
     </morphTargets>
+
   </li>
 </modExtensions>
 ```
